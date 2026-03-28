@@ -1,0 +1,1 @@
+# Microsoft-Genuine.ps1
